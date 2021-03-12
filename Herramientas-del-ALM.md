@@ -8,6 +8,18 @@ Para la integración de Travis en el repositorio se ha seguido la [documentació
 3. Cada vez que se realize un commit, se lanzará una build en Travis
 
 ## Heroku
-idem para Heroku
-[aplicación de heroku](https://stalion73.herokuapp.com/)
+```bash
+=== stalion73
+Addons:         jawsdb:kitefin
+Auto Cert Mgmt: false
+Dynos:          web: 1
+Git URL:        https://git.heroku.com/stalion73.git
+Owner:          antferdom@alum.us.es
+Region:         us
+Repo Size:      0 B
+Slug Size:      204 MB
+Stack:          heroku-20
+Web URL:        https://stalion73.herokuapp.com/
+```
+- **Aplicación desplegada** : [stalion73](https://stalion73.herokuapp.com/)
  
