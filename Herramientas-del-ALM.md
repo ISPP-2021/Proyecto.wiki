@@ -21,7 +21,12 @@ Su instalación depende en función del **sistema operativo** de destino en el c
 $ brew tap heroku/brew && brew install heroku
 ```
 
-- **Windows** : Heroku proporciona un instalador atendiendo a si Windows dispone de una arquitectura de **32** o **64** bits.
+- **Windows** : Se proporciona un instalador atendiendo a si Windows dispone de una arquitectura de **32** o **64** bits.
+
+- **Ubuntu 16+**
+```bash
+$ sudo snap install --classic heroku
+```
 ## Información general
 ```bash
 === stalion73
