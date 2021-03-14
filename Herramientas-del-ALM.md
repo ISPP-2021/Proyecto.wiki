@@ -9,6 +9,19 @@ Para la integración de Travis en el repositorio se ha seguido la [documentació
 
 # Heroku
 
+## Línea de comandos
+La línea de comandos de `heroku`(_CLI_) constituye una parte fundamental a la hora de interactuar y trabajar con esta tecnología. Usada para llevar a cabo prácticamente cualquier tarea respectiva a Heroku desde la terminal.
+
+Su instalación depende en función del **sistema operativo** de destino en el cual se vayan a realizar las tareas correspondientes.
+
+**NOTA** : _La línea de comandos de Heroku requiere **Git**. Es por tanto obligada la presencia de este programa para poder si quiera realizar la posterior instalación de Heroku_
+
+- **macOS** : 
+```bash
+$ brew tap heroku/brew && brew install heroku
+```
+
+- **Windows** : Heroku proporciona un instalador atendiendo a si Windows dispone de una arquitectura de **32** o **64** bits.
 ## Información general
 ```bash
 === stalion73
