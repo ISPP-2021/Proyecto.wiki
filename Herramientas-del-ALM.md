@@ -39,6 +39,16 @@ $ brew tap heroku/brew && brew install heroku
 ```bash
 $ sudo snap install --classic heroku
 ```
+
+**Verificación de la instalación**
+
+En una **terminal** del sistema, usar el comando `heroku --version` : 
+```bash
+$ heroku --version
+heroku/7.50.0 darwin-x64 node-v12.16.2
+```
+
+En la salida producida por el comando anterior debería mostrarse `heroku/x.y.z. De no mostrarse esta salida, pero si haber realizado la instalación correspondiente de la línea de comando de Heroku(_Heroku CLI_), es posible que en el sistema ya existiese previamente una instalación antigua de este programa. En dicho escenario realizar una instalación de la antigua versión que esta generando el bloqueo de su nueva predecesora.
 ## Información general
 ```bash
 === stalion73
