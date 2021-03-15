@@ -93,7 +93,7 @@ _Aún así si el proyecto en cuestión esta bajo el control de versiones proporc
 </configuration>
 ```
 
-** Despliegue a través del plugin de Maven
+**Despliegue a través del plugin de Maven**
 
 La aplicación web debe ser **empaquetada** bajo extensión **.war**, luego se **reservará** el espacio correspondiente en Heroku y finalmente se conformará su despliegue : 
 
