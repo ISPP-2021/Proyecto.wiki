@@ -1,1 +1,1 @@
-![Modelo de dominio de la capa de backend](https://imgur.com/Rbz2IfU)
+![Modelo de dominio de la capa de backend](https://imgur.com/a/dezCPRz)
