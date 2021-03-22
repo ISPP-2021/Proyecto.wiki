@@ -1,1 +1,1 @@
-![Modelo de dominio de la capa de backend](https://imgur.com/a/dezCPRz)
+![](https://imgur.com/a/dezCPRz)
