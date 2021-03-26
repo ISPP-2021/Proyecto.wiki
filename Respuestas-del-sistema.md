@@ -2,23 +2,12 @@
 
 1. [BookingController](#BookingController)
    1. [All](#all)
-      1. [Request](#Request)
-      2. [Respond](#Respond)
    2. [One](#one)
-      1. [Request](#Request)
-      2. [Respond](#Respond)
    3. [Create](#Create)
-      1. [Request](#Request)
-      2. [Respond](#Respond)
    4. [Update](#Update)
-      1. [Request](#Request)
-      2. [Respond](#Respond)
    5. [Cancel](#Create)
-      1. [Positive case](#Positive-case)
-      2. [Negative case](#Negative-case)
    6. [Complete](#Create)
-      1. [Positive case](#Positive-case)
-      2. [Negative case](#Negative-case)
+
 
 
 # BookingController
