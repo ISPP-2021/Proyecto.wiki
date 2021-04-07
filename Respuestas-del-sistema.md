@@ -362,4 +362,117 @@
 ### Response
 
 ```json
-   
+   [
+    {
+        "id": 1,
+        "name": "Pizzeria Gus",
+        "address": "address_1",
+        "businessType": "RESTAURANT",
+        "automatedAccept": true,
+        "supplier": {
+            "id": 1,
+            "name": "Augusto",
+            "lastname": "Garcia",
+            "dni": "00000000A",
+            "email": "cosas@gmail.com",
+            "user": {
+                "username": "aug",
+                "password": "1234",
+                "token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJzb2Z0dGVrSldUIiwic3ViIjoiYXVnIiwiYXV0aG9yaXRpZXMiOlsib3duZXIiXSwiaWF0IjoxNjE3Nzk5MTg3LCJleHAiOjE2MTc4MDUxODd9.ReBVW1_LwQ3l354xU2q_bLEhZqD71__2fFFCQ3O1A24mi6AUShIbvupjkoGCJh2wNJCzEcQrklJC7KVgglk6Bg",
+                "enabled": true,
+                "authorities": [
+                    {
+                        "id": 4,
+                        "authority": "owner",
+                        "new": false
+                    }
+                ]
+            },
+            "new": false
+        },
+        "option": {
+            "id": 1,
+            "automatedAccept": true,
+            "limitAutomated": 3,
+            "defaultDeposit": 0.7,
+            "depositTimeLimit": 5,
+            "new": false
+        },
+        "services": [
+            {
+                "id": 2,
+                "name": "Beber",
+                "description": "Beber con amigos y buenas tapas",
+                "price": 20.3,
+                "duration": 2,
+                "capacity": 2,
+                "deposit": 40.7,
+                "tax": 0.05,
+                "business": "1",
+                "bookings": [
+                    {
+                        "id": 4,
+                        "bookDate": "2021-01-27T22:00:00.000+00:00",
+                        "emisionDate": "2022-01-27T22:00:00.000+00:00",
+                        "status": "IN_PROGRESS",
+                        "servise": "Beber",
+                        "new": false
+                    }
+                ],
+                "new": false
+            },
+            {
+                "id": 8,
+                "name": "Menú del día",
+                "description": "Menú del día de la pizzería",
+                "price": 20.3,
+                "duration": 2,
+                "capacity": 2,
+                "deposit": 40.7,
+                "tax": 0.05,
+                "business": "1",
+                "bookings": [],
+                "new": false
+            },
+            {
+                "id": 1,
+                "name": "Comer",
+                "description": "Ven a comer al restaurante y disfruta",
+                "price": 20.3,
+                "duration": 2,
+                "capacity": 2,
+                "deposit": 40.7,
+                "tax": 0.05,
+                "business": "1",
+                "bookings": [
+                    {
+                        "id": 2,
+                        "bookDate": "2021-01-27T22:00:00.000+00:00",
+                        "emisionDate": "2022-01-27T22:00:00.000+00:00",
+                        "status": "IN_PROGRESS",
+                        "servise": "Comer",
+                        "new": false
+                    },
+                    {
+                        "id": 1,
+                        "bookDate": "2021-01-27T22:00:00.000+00:00",
+                        "emisionDate": "2022-01-27T22:00:00.000+00:00",
+                        "status": "IN_PROGRESS",
+                        "servise": "Comer",
+                        "new": false
+                    },
+                    {
+                        "id": 3,
+                        "bookDate": "2021-01-27T22:00:00.000+00:00",
+                        "emisionDate": "2022-01-27T22:00:00.000+00:00",
+                        "status": "COMPLETED",
+                        "servise": "Comer",
+                        "new": false
+                    }
+                ],
+                "new": false
+            }
+        ],
+        "new": false
+    }
+]```
