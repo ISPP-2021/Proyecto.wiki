@@ -9,7 +9,7 @@
    6. [Complete](#Create)
 
 2. [BusinessController](#BusinessController)
-   1. [All](#allBuC)
+   1. [All](#all (business))
    2. [One](#oneBu)
    3. [My Business](#MyBusiness)
    4. [Update](#Update)
@@ -351,7 +351,7 @@
 ```java
 @RequestMapping("/business")
 ```
-## All
+## All (business)
 ### Request
 
 ```java
