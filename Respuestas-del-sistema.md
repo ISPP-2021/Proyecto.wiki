@@ -807,7 +807,8 @@ public ResponseEntity<?> login(@RequestBody User credentials)
 ### Request
 
 ```java
-
+@RequestMapping(value = "/profile", method = RequestMethod.GET, produces = "application/json")
+	public ResponseEntity<?> profile(SecurityContextHolder contextHolder)
 ```
 
 ### Response SUPPLIER
