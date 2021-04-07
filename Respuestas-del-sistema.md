@@ -36,7 +36,7 @@
     public CollectionModel<EntityModel<Booking>> all() 
 ```
 
-### Respond
+### Response
 
 ```json
 {
@@ -80,7 +80,7 @@
     public EntityModel<Booking> one(@PathVariable Integer id)
 ```
 
-### Respond
+### Response
 
 ```json
 {
@@ -116,7 +116,7 @@
                                             UriComponentsBuilder ucBuilder)
 ```
 
-### Respond
+### Response
 
 **Example input**
 
@@ -152,7 +152,7 @@
                                             BindingResult bindingResult)
 ```
 
-### Respond 
+### Response 
 
 **Example input**
 
@@ -201,7 +201,7 @@
     public ResponseEntity<?> cancel(@PathVariable Integer id)
 ```
 
-### Respond
+### Response
 
 #### Positive case
 
@@ -294,7 +294,7 @@
     public ResponseEntity<?> complete(@PathVariable Integer id)
 ```
 
-### Respond
+### Response
 
 #### Positive case
 
@@ -359,7 +359,7 @@
     public ResponseEntity<?> all() 
 ```
 
-### Respond
+### Response
 
 ```json
    
