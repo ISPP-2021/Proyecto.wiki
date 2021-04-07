@@ -9,15 +9,17 @@
    6. [Complete](#Create)
 
 2. [BusinessController](#BusinessController)
-   1. [All](#all (business))
+   1. [All](#allbusiness)
    2. [One](#oneBu)
    3. [My Business](#MyBusiness)
    4. [Update](#Update)
-   5. [Delete](#Delete)
+   5. [Create](#Create)
+   6. [Delete](#Delete)
+   7. [Add Services](#AddServices)
 
-3. [ServiseController](#ServiseController)
-   1. [All](#all)
-   2. [One](#one)
+3. [UserController](#UserController)
+   1. [Login](#login)
+   2. [Profile](#profile)
    3. [Create](#Create)
    4. [Update](#Update)
 
@@ -689,4 +691,194 @@ Devuelve UNA LISTA de negocios.
         "new": false
     }
 ]
+```
+
+## Update
+### Request
+
+```java
+@RequestMapping(value = "/{id}", method = RequestMethod.PUT, produces = "application/json")
+public ResponseEntity<?> update(@PathVariable("id") Integer id, @RequestBody @Valid Business newBusiness, BindingResult bindingResult)
+```
+
+### Response
+
+JSON del Negocio Actualizado.
+
+## Create
+### Request
+
+```java
+@RequestMapping(value = "", method = RequestMethod.POST, produces = "application/json")
+public ResponseEntity<?> create(@Valid @RequestBody Business business, BindingResult bindingResult, UriComponentsBuilder ucBuilder)
+```
+
+### Response
+
+JSON del mismo negocio creado.
+
+## Delete
+### Request
+
+```java
+@RequestMapping(value = "/{id}", method = RequestMethod.DELETE, produces = "application/json")
+public ResponseEntity<?> delete(@PathVariable("id") Integer id)
+```
+
+### Response
+
+No Content.
+
+## AddService
+### Request
+
+```java
+@RequestMapping(value = "/{id}/addition", method = RequestMethod.PUT, produces = "application/json")
+public ResponseEntity<?> addServise(@PathVariable("id") Integer id, @RequestBody @Valid Servise servise,
+BindingResult bindingResult)
+```
+
+```json
+
+{
+                "id": 1,
+                "name": "Comer",
+                "description": "Ven a comer al restaurante y disfruta",
+                "price": 20.3,
+                "duration": 2,
+                "capacity": 2,
+                "deposit": 40.7,
+                "tax": 0.05,
+                "business": "1",
+                "bookings": [
+                    {
+                        "id": 2,
+                        "bookDate": "2021-01-27T22:00:00.000+00:00",
+                        "emisionDate": "2022-01-27T22:00:00.000+00:00",
+                        "status": "IN_PROGRESS",
+                        "servise": "Comer",
+                        "new": false
+                    },
+                    {
+                        "id": 1,
+                        "bookDate": "2021-01-27T22:00:00.000+00:00",
+                        "emisionDate": "2022-01-27T22:00:00.000+00:00",
+                        "status": "IN_PROGRESS",
+                        "servise": "Comer",
+                        "new": false
+                    }
+                ],
+                "new": false
+            }
+
+```
+
+
+# UserController
+
+## Login
+
+### Request
+
+```java
+@RequestMapping(value = "/login", method = RequestMethod.POST, produces = "application/json")
+public ResponseEntity<?> login(@RequestBody User credentials)
+```
+
+### Response
+
+```json
+{
+    "username": "aug",
+    "password": "1234",
+    "token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJzb2Z0dGVrSldUIiwic3ViIjoiYXVnIiwiYXV0aG9yaXRpZXMiOlsib3duZXIiXSwiaWF0IjoxNjE3ODIwMjM3LCJleHAiOjE2MTc4MjYyMzd9.ioeZem-EsZYZEjgq8IXhFXs4TaUPmKhZOk73ibZ7XR0gWbaY4htCGtvPxoznFSadeouCaeAqHJcif3AtV9Pd2g",
+    "enabled": true,
+    "authorities": [
+        {
+            "id": 4,
+            "authority": "owner",
+            "new": false
+        }
+    ]
+}
+```
+
+## Profile
+### Request
+
+```java
+
+```
+
+### Response SUPPLIER
+
+```json
+
+{
+    "id": 1,
+    "name": "Augusto",
+    "lastname": "Garcia",
+    "dni": "00000000A",
+    "email": "cosas@gmail.com",
+    "user": {
+        "username": "aug",
+        "password": "1234",
+        "token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJzb2Z0dGVrSldUIiwic3ViIjoiYXVnIiwiYXV0aG9yaXRpZXMiOlsib3duZXIiXSwiaWF0IjoxNjE3ODIwMjM3LCJleHAiOjE2MTc4MjYyMzd9.ioeZem-EsZYZEjgq8IXhFXs4TaUPmKhZOk73ibZ7XR0gWbaY4htCGtvPxoznFSadeouCaeAqHJcif3AtV9Pd2g",
+        "enabled": true,
+        "authorities": [
+            {
+                "id": 4,
+                "authority": "owner",
+                "new": false
+            }
+        ]
+    },
+    "new": false
+}
+
+```
+
+### Response CONSUMER
+
+```json 
+{
+    "id": 1,
+    "name": "Jose",
+    "lastname": "Garcia",
+    "dni": "23487343A",
+    "email": "cosas@gmail.com",
+    "user": {
+        "username": "josito",
+        "password": "1234",
+        "token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJzb2Z0dGVrSldUIiwic3ViIjoiam9zaXRvIiwiYXV0aG9yaXRpZXMiOlsidXNlciJdLCJpYXQiOjE2MTc4MjAzNjUsImV4cCI6MTYxNzgyNjM2NX0.aQorR9b_nUIJkRcTTdEktvYZ9qVtIOi8yTY4-czXGTg20QUmgZUh7mqZx-K_xLw7uYsuFWYRsgV2sIsvqcK6Cw",
+        "enabled": true,
+        "authorities": [
+            {
+                "id": 1,
+                "authority": "user",
+                "new": false
+            }
+        ]
+    },
+    "bookings": [
+        {
+            "id": 4,
+            "bookDate": "2021-01-27T22:00:00.000+00:00",
+            "emisionDate": "2022-01-27T22:00:00.000+00:00",
+            "status": "IN_PROGRESS",
+            "servise": "Beber",
+            "new": false
+        },
+        {
+            "id": 1,
+            "bookDate": "2021-01-27T22:00:00.000+00:00",
+            "emisionDate": "2022-01-27T22:00:00.000+00:00",
+            "status": "IN_PROGRESS",
+            "servise": "Comer",
+            "new": false
+        }
+    ],
+    "new": false
+}
+
 ```
