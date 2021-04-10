@@ -11,7 +11,6 @@
 2. [BusinessController](#BusinessController)
    1. [All](#allbusiness)
    2. [One](#oneBu)
-   3. [My Business](#MyBusiness)
    4. [Update](#Update)
    5. [Create](#Create)
    6. [Delete](#Delete)
